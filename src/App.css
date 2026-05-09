@@ -1,0 +1,141 @@
+.page-shell {
+  min-height: 100vh;
+  padding: 3rem 1.25rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero {
+  max-width: 62rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: var(--tone-ink-soft);
+  margin: 0 0 0.8rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 3.1rem);
+  line-height: 1.03;
+  color: var(--tone-ink);
+}
+
+.subline {
+  margin: 0.9rem 0 0;
+  color: var(--tone-ink-soft);
+}
+
+code {
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(37, 31, 28, 0.15);
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+}
+
+.grid {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  position: relative;
+  border: 1px solid rgba(33, 24, 18, 0.2);
+  border-radius: 20px;
+  padding: 1rem;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.86), rgba(249, 234, 216, 0.8));
+  box-shadow: 0 12px 30px rgba(58, 33, 14, 0.08);
+  backdrop-filter: blur(4px);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.12rem;
+  color: var(--tone-ink);
+}
+
+.chip {
+  font-size: 0.75rem;
+  border: 1px solid rgba(33, 24, 18, 0.22);
+  border-radius: 999px;
+  padding: 0.12rem 0.5rem;
+  color: var(--tone-ink-soft);
+}
+
+.email {
+  margin: 0.5rem 0 0.9rem;
+  color: #6d3f1f;
+  font-weight: 500;
+}
+
+.meta {
+  margin: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.meta div {
+  border-top: 1px dashed rgba(33, 24, 18, 0.16);
+  padding-top: 0.45rem;
+}
+
+dt {
+  font-size: 0.71rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tone-ink-soft);
+}
+
+dd {
+  margin: 0.2rem 0 0;
+  color: var(--tone-ink);
+  font-size: 0.83rem;
+}
+
+.error {
+  margin: 0 auto 1rem;
+  max-width: 72rem;
+  color: #932525;
+  background: rgba(252, 223, 223, 0.7);
+  border: 1px solid rgba(147, 37, 37, 0.25);
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+}
+
+.ambient {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(28px);
+  z-index: -1;
+}
+
+.ambient-left {
+  width: 300px;
+  height: 300px;
+  background: rgba(248, 186, 83, 0.45);
+  top: -90px;
+  left: -90px;
+}
+
+.ambient-right {
+  width: 380px;
+  height: 380px;
+  background: rgba(214, 116, 71, 0.34);
+  right: -130px;
+  bottom: -120px;
+}
